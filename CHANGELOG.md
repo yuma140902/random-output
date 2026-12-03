@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.14](https://github.com/yuma140902/random-output/compare/v0.3.13...v0.3.14) - 2026-12-03
+
+### Other
+
+- *(deps)* lock file maintenance ([#85](https://github.com/yuma140902/random-output/pull/85))
+- set Cargo minimum publish age to 7 days ([#86](https://github.com/yuma140902/random-output/pull/86))
+
 ## [0.3.13](https://github.com/yuma140902/random-output/compare/v0.3.12...v0.3.13) - 2026-11-21
 
 ### Other
