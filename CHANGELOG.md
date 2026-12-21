@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.15](https://github.com/yuma140902/random-output/compare/v0.3.14...v0.3.15) - 2026-12-21
+
+### Other
+
+- Add Apache License 2.0 file ([#90](https://github.com/yuma140902/random-output/pull/90))
+- Add MIT License file ([#89](https://github.com/yuma140902/random-output/pull/89))
+
 ## [0.3.14](https://github.com/yuma140902/random-output/compare/v0.3.13...v0.3.14) - 2026-12-08
 
 ### Other
