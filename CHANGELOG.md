@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.16](https://github.com/yuma140902/random-output/compare/v0.3.15...v0.3.16) - 2026-12-29
+
+### Other
+
+- update Cargo.lock dependencies
+
 ## [0.3.15](https://github.com/yuma140902/random-output/compare/v0.3.14...v0.3.15) - 2026-12-21
 
 ### Other
